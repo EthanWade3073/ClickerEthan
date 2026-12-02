@@ -1,0 +1,10 @@
+# Tell Git these are binary files so it never changes their line endings.
+# Without this, PDFs get corrupted when cloned on Windows.
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.wav binary
+*.ogg binary
+*.mp3 binary

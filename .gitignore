@@ -1,0 +1,7 @@
+# Virtual environment (each student makes their own, never commit it)
+.venv/
+venv/
+
+# Python cache files
+__pycache__/
+*.pyc
